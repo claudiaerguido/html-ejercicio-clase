@@ -1,0 +1,47 @@
+/* ===== Selectores simples ===== */
+h1 { color: red; }                  /* elemento */
+#menu { background: #333; }         /* id */
+.item { background: #fff; }         /* clase */
+
+/* ===== Cabecera ===== */
+header {
+  margin-left: 220px; 
+  background: #eee;
+  padding: 12px;
+  border-bottom: 1px solid #ccc;
+}
+header h1 { margin: 0; }
+
+/* ===== Menú lateral ===== */
+/* (selector por id) */
+#menu {
+  color: #f1f1f1;
+  width: 200px;
+  padding: 10px;
+  position: fixed;/* se queda pegado a la izquierda */
+  top: 0;
+  left: 0;
+  height: 100%;
+}
+
+/* lista del menú (combinador descendiente) */
+#menu ul { list-style: none; margin: 0; padding: 0; }
+#menu li { margin-bottom: 6px; }
+
+/* enlaces del menú (pseudo-clase y selector de atributo) */
+#menu a { color: #f1f1f1; text-decoration: none; display: block; padding: 6px; }
+#menu a:hover { background: #999; }                 /* pseudo-clase */
+a[target="_blank"] { text-decoration: underline; }  /* atributo */
+
+/* ===== Contenido principal ===== */
+#contenido {               /* selector por id */
+  margin-left: 220px;      /* hueco para el menú */
+  padding: 16px;
+}
+
+/* ===== Ejemplo de “modelo de caja”  ===== */
+.caja {
+  border: 1px solid #ccc;  /* borde */
+  padding: 10px;           /* padding */
+  margin: 10px 0;          /* margen */
+}
